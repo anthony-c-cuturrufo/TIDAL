@@ -1,0 +1,13 @@
+checkpoints/
+logs/
+tb_logs/
+__pycache__/
+notebooks/
+yolo/knee_test_yolo11/
+yolo/knee_val_yolo11/
+yolo/runs/
+
+*.csv
+*.pt
+*.log
+*.pth

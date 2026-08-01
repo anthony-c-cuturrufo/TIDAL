@@ -1,0 +1,7 @@
+path: /local2/acc/OAI/Knee_Joint/KneeXrayData/YOLO
+train: images/train
+val: images/val
+test: images/test
+
+nc: 5
+names: ['0', '1', '2', '3', '4']
